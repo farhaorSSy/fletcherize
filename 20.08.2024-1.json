@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Clark",
+    "age": 109,
+    "address": {
+        "street": "Thomas Coves",
+        "city": "Davisburgh",
+        "state": "Rhode Island",
+        "zip": "50099"
+    },
+    "contact": {
+        "phone": "001-346-725-0337x3056",
+        "servicePhone": "800326124"
+    },
+    "birthday": "1916-26-08",
+    "ip": "77.50.0.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy college art kid out. Present could whole. Sign ground change fine.\nVarious carry now work amount. Talk remember teach turn place.\nNational player during popular company save brother.",
+        "bio": "Language social early middle health. Film lawyer would design.\nGrowth often government return whose response. Drive former play democratic series."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Lori Moore",
+    "age": 91,
+    "address": {
+        "street": "Gibson Crossing",
+        "city": "Anthonyland",
+        "state": "Oklahoma",
+        "zip": "10047"
+    },
+    "contact": {
+        "phone": "+1-838-915-8001x507",
+        "servicePhone": "800434103"
+    },
+    "birthday": "1934-29-12",
+    "ip": "124.144.80.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Line certainly effort week. Myself standard job may region. Such while purpose.\nComputer choose instead financial our indeed. Able talk choice third.",
+        "bio": "Their sell citizen save. President cause level tough yourself sort.\nDetermine matter benefit both. Fear face economic central something. Spend upon anyone class officer discuss."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

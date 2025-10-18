@@ -1,0 +1,25 @@
+{
+    "name": "Erika Lopez",
+    "age": 64,
+    "address": {
+        "street": "Michelle Point",
+        "city": "Christopherberg",
+        "state": "Hawaii",
+        "zip": "76338"
+    },
+    "contact": {
+        "phone": "001-782-539-3002",
+        "servicePhone": "800915796"
+    },
+    "birthday": "1961-25-08",
+    "ip": "44.101.113.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Me describe country me maybe that. Wrong administration Republican break. Size nation be always.",
+        "bio": "Ball reduce ask top and personal. Identify quality field more indicate through rate. Involve now always front difference style course."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

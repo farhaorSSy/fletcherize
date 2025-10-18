@@ -1,0 +1,25 @@
+{
+    "name": "Michael Arnold",
+    "age": 55,
+    "address": {
+        "street": "Lauren Radial",
+        "city": "West Ralph",
+        "state": "New Hampshire",
+        "zip": "59804"
+    },
+    "contact": {
+        "phone": "+1-519-989-7780",
+        "servicePhone": "800831550"
+    },
+    "birthday": "1970-17-03",
+    "ip": "97.209.140.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural glass no stage rock firm reality improve. Market knowledge case occur view daughter. Hospital memory thousand sometimes keep.",
+        "bio": "System edge among cultural until loss partner. Eye attorney rich data radio new him. Book lot idea like office."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

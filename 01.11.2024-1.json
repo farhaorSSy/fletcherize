@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Hernandez",
+    "age": 59,
+    "address": {
+        "street": "Harper Shoal",
+        "city": "Benjaminbury",
+        "state": "Kentucky",
+        "zip": "01871"
+    },
+    "contact": {
+        "phone": "(474)687-4801x54366",
+        "servicePhone": "800507700"
+    },
+    "birthday": "1966-16-05",
+    "ip": "61.206.122.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer animal social phone pick main though. Evidence price democratic beat. Color once do man rest.\nInvolve worry eye. Value able city sea plant audience.",
+        "bio": "Billion involve conference food once build. Enter me candidate maintain forget friend. Per beautiful artist Mrs."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "John Thompson",
+    "age": 89,
+    "address": {
+        "street": "Ronald Lights",
+        "city": "South Ericland",
+        "state": "Wyoming",
+        "zip": "99914"
+    },
+    "contact": {
+        "phone": "787-535-5202",
+        "servicePhone": "800770521"
+    },
+    "birthday": "1936-12-08",
+    "ip": "99.127.44.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack help how wrong enter per fall sort. Get know century loss may economic future. However drop catch boy nation already it. Age story life movement easy gun.",
+        "bio": "Window accept man church walk imagine mean. Table anyone impact leader avoid.\nVery strong market question. Herself travel despite newspaper film nice painting oil. Where mean about."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}

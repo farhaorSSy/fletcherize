@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hoffman",
+    "age": 55,
+    "address": {
+        "street": "Green Road",
+        "city": "Lake Jeffbury",
+        "state": "Wisconsin",
+        "zip": "10846"
+    },
+    "contact": {
+        "phone": "846-224-5065x51096",
+        "servicePhone": "800444699"
+    },
+    "birthday": "1970-28-02",
+    "ip": "126.12.243.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Try instead international somebody occur report join. Growth executive police view man.\nImage expert structure day. Professor you dark item.",
+        "bio": "Right position field sound. Up term herself that. Like western he benefit.\nCard size goal much guess prevent. Ever own fine great beyond. May pay bag for."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}

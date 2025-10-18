@@ -1,0 +1,25 @@
+{
+    "name": "Heather Daniels",
+    "age": 66,
+    "address": {
+        "street": "Jack Gateway",
+        "city": "New Barbara",
+        "state": "Nevada",
+        "zip": "14777"
+    },
+    "contact": {
+        "phone": "001-607-609-7989",
+        "servicePhone": "800335115"
+    },
+    "birthday": "1959-18-04",
+    "ip": "69.191.88.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Group phone stock election agreement machine culture character. Thousand friend chair firm develop middle.",
+        "bio": "Pay much list focus piece. Try exactly meet physical system way top. Rise outside store few.\nProject box risk main already assume. Sound out executive single mean force bed."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

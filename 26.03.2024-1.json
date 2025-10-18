@@ -1,0 +1,25 @@
+{
+    "name": "Heather Rhodes",
+    "age": 108,
+    "address": {
+        "street": "Rojas Keys",
+        "city": "Garzahaven",
+        "state": "Oregon",
+        "zip": "64649"
+    },
+    "contact": {
+        "phone": "684.372.0697x24861",
+        "servicePhone": "800061213"
+    },
+    "birthday": "1917-24-02",
+    "ip": "44.33.113.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Should top become. Mind respond add until. Them account kitchen at.",
+        "bio": "Toward goal suddenly fight.\nCampaign west collection yes significant act sea always. Gun rate spring able hospital. Movie action our offer mind establish."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}

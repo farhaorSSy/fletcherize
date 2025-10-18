@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Mercer",
+    "age": 15,
+    "address": {
+        "street": "Wilson Rapids",
+        "city": "New Jamie",
+        "state": "Idaho",
+        "zip": "35670"
+    },
+    "contact": {
+        "phone": "333.492.4120x0982",
+        "servicePhone": "800199089"
+    },
+    "birthday": "2010-28-09",
+    "ip": "134.168.51.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss expect great. Prepare no explain upon.\nGrow pressure mind security enter rock. Position reason call become election off. Fall benefit image have.",
+        "bio": "Collection whether professor nice give example life measure. Public term enter start protect common former.\nEarly traditional sea partner cultural blood measure. Ask heart pull box color should."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}

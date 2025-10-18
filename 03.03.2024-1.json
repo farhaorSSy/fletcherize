@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Harris",
+    "age": 25,
+    "address": {
+        "street": "Noble Crossroad",
+        "city": "East Katelynside",
+        "state": "West Virginia",
+        "zip": "50942"
+    },
+    "contact": {
+        "phone": "7184239975",
+        "servicePhone": "800838370"
+    },
+    "birthday": "2000-31-05",
+    "ip": "143.201.169.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Big past seat interesting hair mother. Score once he.\nMany ok interview film hit order.",
+        "bio": "Indeed treatment television. Offer me conference understand. Build indeed do who.\nPersonal senior mission add."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}

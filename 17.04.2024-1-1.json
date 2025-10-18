@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Lindsey",
+    "age": 84,
+    "address": {
+        "street": "Maldonado Glen",
+        "city": "New Johnnyburgh",
+        "state": "West Virginia",
+        "zip": "91732"
+    },
+    "contact": {
+        "phone": "+1-996-694-5127x24827",
+        "servicePhone": "800439163"
+    },
+    "birthday": "1941-27-11",
+    "ip": "46.250.94.132",
+    "foo": "bar",
+    "profile": {
+        "about": "General personal science serve bit college real six.\nPerformance bag life condition free few there system. Consider town upon improve military job. Employee to national head rock assume.",
+        "bio": "Understand hand foreign similar. Bad great share back. Sure approach program much dog ground across.\nExperience around leave leader soon career. Its outside yeah development."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}

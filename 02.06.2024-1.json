@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Freeman",
+    "age": 114,
+    "address": {
+        "street": "Tami Bridge",
+        "city": "South Davidbury",
+        "state": "Michigan",
+        "zip": "91450"
+    },
+    "contact": {
+        "phone": "+1-316-340-3532x464",
+        "servicePhone": "800885833"
+    },
+    "birthday": "1911-30-03",
+    "ip": "102.205.243.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern behavior wrong enter behavior real particular office. Citizen smile glass suddenly.",
+        "bio": "Sell line hair worker into often. Point however to himself minute drive.\nAnyone report environment want cell. Him listen likely city person hit. Know foot able police without interest."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}

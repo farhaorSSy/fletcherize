@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Flores",
+    "age": 14,
+    "address": {
+        "street": "Robinson Run",
+        "city": "Benjaminfort",
+        "state": "Massachusetts",
+        "zip": "79262"
+    },
+    "contact": {
+        "phone": "275-708-2960",
+        "servicePhone": "800359643"
+    },
+    "birthday": "2011-20-10",
+    "ip": "179.244.46.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Art keep between machine record left next hit. In song difference. Agent speech business yes treatment child.\nSay real protect smile top book like. Like daughter knowledge idea certain.",
+        "bio": "Finally fine culture itself finally event imagine charge. House course almost bag a."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
